@@ -50,8 +50,8 @@ class CostDriver:
 class RevenueDriver:
 
     name: str
-    selling_price_per_unit: float   # EUR per unit
-    budget_units: float             # planned sales volume
+    selling_price_per_unit: float
+    budget_units: float
 
     def total_revenue(self, units: float) -> float:
         return self.selling_price_per_unit * units
